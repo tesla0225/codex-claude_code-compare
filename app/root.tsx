@@ -33,6 +33,13 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body>
+        <header className="border-b">
+          <nav className="container mx-auto p-4 flex items-center gap-4">
+            <a href="/" className="font-semibold">EC Mock</a>
+            <a href="/products" className="text-blue-600 hover:underline">商品一覧</a>
+            <a href="/cart" className="text-blue-600 hover:underline">カート</a>
+          </nav>
+        </header>
         {children}
         <ScrollRestoration />
         <Scripts />
